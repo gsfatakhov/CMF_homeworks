@@ -37,5 +37,5 @@ Last event timestamp: 2026-03-09T18:00:02.630075425Z
 Run hard:
 
 ```bash
-echo "path/to/file.mbo.json" | ./build/task1_hard
+./build/task1_hard path/to/folder_with_json_files
 ```
