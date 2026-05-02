@@ -1,0 +1,12 @@
+# Datasets
+XEUR-20260409-HJTR7RCAKT/
+XEUR-20260409-HTT6HHLT6R/
+datasets/
+
+# Tasks
+task1_docs/
+
+
+# IDE
+.vscode/
+build/
